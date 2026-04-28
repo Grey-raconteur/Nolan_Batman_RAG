@@ -1,0 +1,15 @@
+# Virtual Environment
+batman_rag_env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Local Database (better to let users run ingest_scripts.py)
+batman_chroma_db/
+
+# PDF Data 
+data/*.pdf
+
+# System files
+.DS_Store
